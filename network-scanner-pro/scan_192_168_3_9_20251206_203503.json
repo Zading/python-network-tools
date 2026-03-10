@@ -1,0 +1,44 @@
+[
+  {
+    "port": 3306,
+    "protocol": "TCP",
+    "status": "open",
+    "service": "MySQL",
+    "latency_ms": 0.63,
+    "banner": "D\u0000\u0000\u0000j\u0004Host '192.168.3.9' is not allowed to connect to this MySQL server",
+    "vulnerabilities": [
+      "MySQL Weak Auth",
+      "MySQL Injection"
+    ]
+  },
+  {
+    "port": 135,
+    "protocol": "TCP",
+    "status": "open",
+    "service": "MSRPC",
+    "latency_ms": 0.66,
+    "banner": "",
+    "vulnerabilities": []
+  },
+  {
+    "port": 139,
+    "protocol": "TCP",
+    "status": "open",
+    "service": "NetBIOS",
+    "latency_ms": 0.58,
+    "banner": "",
+    "vulnerabilities": []
+  },
+  {
+    "port": 445,
+    "protocol": "TCP",
+    "status": "open",
+    "service": "SMB",
+    "latency_ms": 0.42,
+    "banner": "",
+    "vulnerabilities": [
+      "SMB EternalBlue",
+      "SMB Brute Force"
+    ]
+  }
+]
