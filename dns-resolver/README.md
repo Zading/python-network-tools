@@ -279,6 +279,7 @@ Este proyecto es de código abierto y está disponible para uso educativo y pers
 ## 👤 Autor
 
 Curso Python Cursor
+Zading Iván Ramos Salazar
 
 ---
 
