@@ -12,6 +12,7 @@ env/
 # Build files
 build/
 dist/
+*.exe
 
 # Logs
 *.log
